@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👨🏻‍💻 Erick Ramos Vieira
+**`Analista de Dados`**
+**`Analista de Power BI`**
+#
+Me chamo Erick Ramos Vieira, tenho 21 anos e sou natural do Distrito Federal. Concluí meu ensino superior na Faculdade Mauá, com cursos nas áreas de Admnistração e Informática. Atualmente, estou em estudo sobre Inteligência Artificial e Programação em Pyhton e React. Sou apaixonada por Dados e Informações e tenho como um de meus objetivos apoiar pessoas em suas análises atráves do meu projeto "[Ordata - Gestão Financeira](https://www.instagram.com/ordata_gestao)".
 
-<!--
-**Erick-Ramos-Vieira/Erick-Ramos-Vieira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="left">Acesse meu LinkedIn:</h3>
+<p align="left">
 
-Here are some ideas to get you started:
+<a href="https://www.linkedin.com/in/erick-ramos-vieira-442a84291" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="erick-ramos-vieira" height="30" width="40" /></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3 align="left">Acesse meu instagram:</h3>
+<p align="left">
+
+<a href="https://instagram.com/erick_south1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="erick_south1" height="30" width="40" /></a>
+</p>
